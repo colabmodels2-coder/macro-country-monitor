@@ -89,7 +89,7 @@ CIV,Ivory Coast,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1961-12-31
 CIV,Ivory Coast,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1962-12-31,8.64569558764582,WorldBank,percent_gdp
 CIV,Ivory Coast,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1963-12-31,10.4155857698849,WorldBank,percent_gdp
 CIV,Ivory Coast,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1964-12-31,11.1632600504444,WorldBank,percent_gdp
-CIV,Ivory Coast,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1965-12-31,6.69919163317253,WorldBank,percent_gdp
+CIV,Ivory Coast,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1965-12-31,6.69919163317254,WorldBank,percent_gdp
 CIV,Ivory Coast,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1966-12-31,7.71063549015994,WorldBank,percent_gdp
 CIV,Ivory Coast,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1967-12-31,7.43243166164477,WorldBank,percent_gdp
 CIV,Ivory Coast,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1968-12-31,12.7049084758028,WorldBank,percent_gdp
@@ -502,9 +502,9 @@ EGY,Egypt,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2019-12-31,-3.2075
 EGY,Egypt,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2020-12-31,-3.70903990583373,WorldBank,percent_gdp
 EGY,Egypt,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2021-12-31,-4.38240299812,WorldBank,percent_gdp
 EGY,Egypt,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2022-12-31,-2.2100904275198,WorldBank,percent_gdp
-EGY,Egypt,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2023-12-31,-3.17338763053557,WorldBank,percent_gdp
-EGY,Egypt,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2024-12-31,-5.68596234093522,WorldBank,percent_gdp
-EGY,Egypt,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2025-12-31,-3.81547628555514,WorldBank,percent_gdp
+EGY,Egypt,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2023-12-31,-3.17338760075615,WorldBank,percent_gdp
+EGY,Egypt,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2024-12-31,-5.68596233493642,WorldBank,percent_gdp
+EGY,Egypt,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2025-12-31,-3.81547627290696,WorldBank,percent_gdp
 EGY,Egypt,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1960-12-31,-1.9593118514473,WorldBank,percent_gdp
 EGY,Egypt,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1961-12-31,-2.09557883976489,WorldBank,percent_gdp
 EGY,Egypt,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1962-12-31,-4.4660907921338,WorldBank,percent_gdp
@@ -570,7 +570,7 @@ EGY,Egypt,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2021-12-31,-8.73
 EGY,Egypt,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2022-12-31,-6.80905323557539,WorldBank,percent_gdp
 EGY,Egypt,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2023-12-31,-2.23821809086791,WorldBank,percent_gdp
 EGY,Egypt,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2024-12-31,-6.84826766714811,WorldBank,percent_gdp
-EGY,Egypt,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2025-12-31,-11.6942909760589,WorldBank,percent_gdp
+EGY,Egypt,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2025-12-31,-9.82124149491073,WorldBank,percent_gdp
 EGY,Egypt,FX_USD,Exchange Rate vs USD,2025-10-01,49.2,Manual,local_currency_per_usd
 EGY,Egypt,FX_USD,Exchange Rate vs USD,2025-11-01,49.7,Manual,local_currency_per_usd
 EGY,Egypt,FX_USD,Exchange Rate vs USD,2025-12-01,50.1,Manual,local_currency_per_usd
@@ -637,9 +637,9 @@ EGY,Egypt,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2019-12-31,2962.988920
 EGY,Egypt,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2020-12-31,3511.11381026379,WorldBank,usd
 EGY,Egypt,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2021-12-31,3827.35415374308,WorldBank,usd
 EGY,Egypt,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2022-12-31,4233.30783744856,WorldBank,usd
-EGY,Egypt,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2023-12-31,3456.78965212363,WorldBank,usd
-EGY,Egypt,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2024-12-31,3338.47371043679,WorldBank,usd
-EGY,Egypt,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2025-12-31,3085.80712036204,WorldBank,usd
+EGY,Egypt,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2023-12-31,3456.78968456253,WorldBank,usd
+EGY,Egypt,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2024-12-31,3338.47371395895,WorldBank,usd
+EGY,Egypt,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2025-12-31,3085.80713059139,WorldBank,usd
 EGY,Egypt,GOV_DEBT_GDP,Central Government Debt (% GDP),2007-12-31,85.7885338345865,WorldBank,percent_gdp
 EGY,Egypt,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),1960-12-31,21.8255051884216,WorldBank,percent_gdp
 EGY,Egypt,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),1961-12-31,19.7418860209558,WorldBank,percent_gdp
@@ -706,7 +706,7 @@ EGY,Egypt,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2021-12-31,19.29
 EGY,Egypt,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2022-12-31,21.8960790564233,WorldBank,percent_gdp
 EGY,Egypt,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2023-12-31,21.3443094314355,WorldBank,percent_gdp
 EGY,Egypt,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2024-12-31,23.2245098772607,WorldBank,percent_gdp
-EGY,Egypt,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2025-12-31,31.5143194274435,WorldBank,percent_gdp
+EGY,Egypt,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2025-12-31,29.6429240965583,WorldBank,percent_gdp
 EGY,Egypt,POLICY_RATE,Policy Rate,2025-10-01,27.25,Manual,percent
 EGY,Egypt,POLICY_RATE,Policy Rate,2025-11-01,27.25,Manual,percent
 EGY,Egypt,POLICY_RATE,Policy Rate,2025-12-01,27.25,Manual,percent
@@ -919,10 +919,10 @@ GHA,Ghana,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2018-12-31,-3.0398
 GHA,Ghana,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2019-12-31,-2.72699375813964,WorldBank,percent_gdp
 GHA,Ghana,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2020-12-31,-3.04816313374944,WorldBank,percent_gdp
 GHA,Ghana,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2021-12-31,-2.8205574143058,WorldBank,percent_gdp
-GHA,Ghana,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2022-12-31,-2.33126484632355,WorldBank,percent_gdp
-GHA,Ghana,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2023-12-31,-0.911884130701339,WorldBank,percent_gdp
+GHA,Ghana,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2022-12-31,-2.33126484639335,WorldBank,percent_gdp
+GHA,Ghana,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2023-12-31,-0.911884130704625,WorldBank,percent_gdp
 GHA,Ghana,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2024-12-31,1.91923157284387,WorldBank,percent_gdp
-GHA,Ghana,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2025-12-31,8.22421088927033,WorldBank,percent_gdp
+GHA,Ghana,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2025-12-31,8.22421067097249,WorldBank,percent_gdp
 GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1960-12-31,-7.24971231300345,WorldBank,percent_gdp
 GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1961-12-31,-10.3225806451613,WorldBank,percent_gdp
 GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1962-12-31,-4.25531914893617,WorldBank,percent_gdp
@@ -984,10 +984,11 @@ GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2017-12-31,-2.79
 GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2018-12-31,-1.04872656663728,WorldBank,percent_gdp
 GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2019-12-31,-1.92560300708984,WorldBank,percent_gdp
 GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2020-12-31,-3.52465774282018,WorldBank,percent_gdp
-GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2021-12-31,-2.59759197358838,WorldBank,percent_gdp
-GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2022-12-31,-0.787368689149668,WorldBank,percent_gdp
-GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2023-12-31,-0.846228541309404,WorldBank,percent_gdp
-GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2024-12-31,1.14469463706007,WorldBank,percent_gdp
+GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2021-12-31,-2.59759197445475,WorldBank,percent_gdp
+GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2022-12-31,-0.787368689615186,WorldBank,percent_gdp
+GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2023-12-31,-0.817993259199652,WorldBank,percent_gdp
+GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2024-12-31,3.46260600916217,WorldBank,percent_gdp
+GHA,Ghana,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2025-12-31,7.86925630466521,WorldBank,percent_gdp
 GHA,Ghana,FX_USD,Exchange Rate vs USD,2025-10-01,15.1,Manual,local_currency_per_usd
 GHA,Ghana,FX_USD,Exchange Rate vs USD,2025-11-01,15.3,Manual,local_currency_per_usd
 GHA,Ghana,FX_USD,Exchange Rate vs USD,2025-12-01,15.5,Manual,local_currency_per_usd
@@ -1053,10 +1054,10 @@ GHA,Ghana,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2018-12-31,2195.321660
 GHA,Ghana,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2019-12-31,2186.65822682613,WorldBank,usd
 GHA,Ghana,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2020-12-31,2195.45481659987,WorldBank,usd
 GHA,Ghana,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2021-12-31,2445.18662529344,WorldBank,usd
-GHA,Ghana,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2022-12-31,2229.89122654479,WorldBank,usd
-GHA,Ghana,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2023-12-31,2383.90410476221,WorldBank,usd
+GHA,Ghana,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2022-12-31,2229.89122647803,WorldBank,usd
+GHA,Ghana,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2023-12-31,2383.90410475362,WorldBank,usd
 GHA,Ghana,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2024-12-31,2419.2518672482,WorldBank,usd
-GHA,Ghana,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2025-12-31,3257.1588903576,WorldBank,usd
+GHA,Ghana,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2025-12-31,3257.1589768134,WorldBank,usd
 GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),1960-12-31,35.4430379746835,WorldBank,percent_gdp
 GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),1961-12-31,36.4516129032258,WorldBank,percent_gdp
 GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),1962-12-31,28.4701114488348,WorldBank,percent_gdp
@@ -1118,10 +1119,11 @@ GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2017-12-31,36.67
 GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2018-12-31,34.5036220155637,WorldBank,percent_gdp
 GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2019-12-31,39.3752028696209,WorldBank,percent_gdp
 GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2020-12-31,35.0500782295317,WorldBank,percent_gdp
-GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2021-12-31,32.6527114432115,WorldBank,percent_gdp
-GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2022-12-31,35.4514122414706,WorldBank,percent_gdp
-GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2023-12-31,32.617045035709,WorldBank,percent_gdp
-GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2024-12-31,33.9110885619442,WorldBank,percent_gdp
+GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2021-12-31,32.652711446677,WorldBank,percent_gdp
+GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2022-12-31,35.4514122486488,WorldBank,percent_gdp
+GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2023-12-31,32.3041236367893,WorldBank,percent_gdp
+GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2024-12-31,32.7001321805163,WorldBank,percent_gdp
+GHA,Ghana,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2025-12-31,27.8178988972926,WorldBank,percent_gdp
 GHA,Ghana,POLICY_RATE,Policy Rate,2025-10-01,28.0,Manual,percent
 GHA,Ghana,POLICY_RATE,Policy Rate,2025-11-01,28.0,Manual,percent
 GHA,Ghana,POLICY_RATE,Policy Rate,2025-12-01,28.0,Manual,percent
@@ -1340,7 +1342,7 @@ NGA,Nigeria,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2021-12-31,-0.53
 NGA,Nigeria,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2022-12-31,0.15744623858689,WorldBank,percent_gdp
 NGA,Nigeria,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2023-12-31,1.31788745938512,WorldBank,percent_gdp
 NGA,Nigeria,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2024-12-31,7.54413457345489,WorldBank,percent_gdp
-NGA,Nigeria,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2025-12-31,4.82784315736378,WorldBank,percent_gdp
+NGA,Nigeria,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2025-12-31,4.82784315736377,WorldBank,percent_gdp
 NGA,Nigeria,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1960-12-31,-7.68345193742556,WorldBank,percent_gdp
 NGA,Nigeria,FX_USD,Exchange Rate vs USD,2025-10-01,1490.0,Manual,local_currency_per_usd
 NGA,Nigeria,FX_USD,Exchange Rate vs USD,2025-11-01,1505.0,Manual,local_currency_per_usd
@@ -1582,14 +1584,14 @@ ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2014-12-31,-0.34
 ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2015-12-31,-0.637491637323498,WorldBank,percent_gdp
 ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2016-12-31,-2.10324885883263,WorldBank,percent_gdp
 ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2017-12-31,-3.19415712159883,WorldBank,percent_gdp
-ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2018-12-31,-4.60748728741796,WorldBank,percent_gdp
-ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2019-12-31,-4.86977887140915,WorldBank,percent_gdp
-ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2020-12-31,-5.14044816549562,WorldBank,percent_gdp
-ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2021-12-31,-7.21432085371443,WorldBank,percent_gdp
-ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2022-12-31,-9.25302809964963,WorldBank,percent_gdp
-ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2023-12-31,-7.03377443891132,WorldBank,percent_gdp
-ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2024-12-31,-8.16757110224326,WorldBank,percent_gdp
-ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2025-12-31,-7.90302624508594,WorldBank,percent_gdp
+ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2018-12-31,-4.61069912910653,WorldBank,percent_gdp
+ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2019-12-31,-4.90043391888877,WorldBank,percent_gdp
+ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2020-12-31,-5.17620013363987,WorldBank,percent_gdp
+ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2021-12-31,-7.25218045218582,WorldBank,percent_gdp
+ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2022-12-31,-9.29416959771305,WorldBank,percent_gdp
+ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2023-12-31,-7.04613261430915,WorldBank,percent_gdp
+ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2024-12-31,-8.11085515861192,WorldBank,percent_gdp
+ROU,Romania,CURRENT_ACCOUNT_GDP,Current Account Balance (% GDP),2025-12-31,-7.43210825431489,WorldBank,percent_gdp
 ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1990-12-31,-9.4533162373237,WorldBank,percent_gdp
 ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1991-12-31,-3.93393529651981,WorldBank,percent_gdp
 ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),1992-12-31,-8.40741723611756,WorldBank,percent_gdp
@@ -1618,14 +1620,14 @@ ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2014-12-31,-0.
 ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2015-12-31,-0.822189532054375,WorldBank,percent_gdp
 ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2016-12-31,-1.05985794194108,WorldBank,percent_gdp
 ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2017-12-31,-2.48751615449415,WorldBank,percent_gdp
-ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2018-12-31,-3.52278770078187,WorldBank,percent_gdp
-ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2019-12-31,-4.23595620434788,WorldBank,percent_gdp
-ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2020-12-31,-4.41936436463587,WorldBank,percent_gdp
-ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2021-12-31,-5.6824219989049,WorldBank,percent_gdp
-ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2022-12-31,-6.92344014991213,WorldBank,percent_gdp
-ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2023-12-31,-4.88613731364601,WorldBank,percent_gdp
-ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2024-12-31,-6.00893039400726,WorldBank,percent_gdp
-ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2025-12-31,-5.24616170622398,WorldBank,percent_gdp
+ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2018-12-31,-3.52524340726385,WorldBank,percent_gdp
+ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2019-12-31,-4.2626213655379,WorldBank,percent_gdp
+ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2020-12-31,-4.45010991174872,WorldBank,percent_gdp
+ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2021-12-31,-5.7122195546031,WorldBank,percent_gdp
+ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2022-12-31,-6.95426074317351,WorldBank,percent_gdp
+ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2023-12-31,-4.89473105843894,WorldBank,percent_gdp
+ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2024-12-31,-5.99096891339835,WorldBank,percent_gdp
+ROU,Romania,EXPORTS_PCT_GDP,Exports of Goods and Services (% GDP),2025-12-31,-5.05396568787469,WorldBank,percent_gdp
 ROU,Romania,FX_USD,Exchange Rate vs USD,2025-10-01,4.58,Manual,local_currency_per_usd
 ROU,Romania,FX_USD,Exchange Rate vs USD,2025-11-01,4.62,Manual,local_currency_per_usd
 ROU,Romania,FX_USD,Exchange Rate vs USD,2025-12-01,4.65,Manual,local_currency_per_usd
@@ -1660,14 +1662,14 @@ ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2014-12-31,10031.771
 ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2015-12-31,8977.01748158196,WorldBank,usd
 ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2016-12-31,9404.54005870715,WorldBank,usd
 ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2017-12-31,10727.9822007426,WorldBank,usd
-ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2018-12-31,12416.134317959,WorldBank,usd
-ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2019-12-31,12909.6104013244,WorldBank,usd
-ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2020-12-31,13009.1525348396,WorldBank,usd
-ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2021-12-31,14908.0412813921,WorldBank,usd
-ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2022-12-31,15503.4691366242,WorldBank,usd
-ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2023-12-31,18244.4186876321,WorldBank,usd
-ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2024-12-31,20080.2096215595,WorldBank,usd
-ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2025-12-31,22537.9532108047,WorldBank,usd
+ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2018-12-31,12407.4851615737,WorldBank,usd
+ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2019-12-31,12828.8533242275,WorldBank,usd
+ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2020-12-31,12919.2984343409,WorldBank,usd
+ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2021-12-31,14829.9657447592,WorldBank,usd
+ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2022-12-31,15434.3060178665,WorldBank,usd
+ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2023-12-31,18212.0950398218,WorldBank,usd
+ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2024-12-31,20171.6762669288,WorldBank,usd
+ROU,Romania,GDP_PER_CAPITA_USD,GDP per Capita (Current US$),2025-12-31,22670.6646916172,WorldBank,usd
 ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),1990-12-31,26.1802074833897,WorldBank,percent_gdp
 ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),1991-12-31,21.5345523844095,WorldBank,percent_gdp
 ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),1992-12-31,36.1988323492337,WorldBank,percent_gdp
@@ -1696,14 +1698,14 @@ ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2014-12-31,41.
 ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2015-12-31,42.1713831168849,WorldBank,percent_gdp
 ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2016-12-31,43.4761931163147,WorldBank,percent_gdp
 ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2017-12-31,44.8217903606371,WorldBank,percent_gdp
-ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2018-12-31,45.3069789051814,WorldBank,percent_gdp
-ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2019-12-31,44.5711596314136,WorldBank,percent_gdp
-ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2020-12-31,41.3905053604534,WorldBank,percent_gdp
-ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2021-12-31,46.3768092724597,WorldBank,percent_gdp
-ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2022-12-31,50.4365455441284,WorldBank,percent_gdp
-ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2023-12-31,44.1307348599346,WorldBank,percent_gdp
-ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2024-12-31,41.6119570939538,WorldBank,percent_gdp
-ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2025-12-31,40.7304740245655,WorldBank,percent_gdp
+ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2018-12-31,45.3385620294643,WorldBank,percent_gdp
+ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2019-12-31,44.8517331545246,WorldBank,percent_gdp
+ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2020-12-31,41.6784593799879,WorldBank,percent_gdp
+ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2021-12-31,46.6200005661839,WorldBank,percent_gdp
+ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2022-12-31,50.6610703789022,WorldBank,percent_gdp
+ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2023-12-31,44.2083520549839,WorldBank,percent_gdp
+ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2024-12-31,41.4182584145862,WorldBank,percent_gdp
+ROU,Romania,IMPORTS_PCT_GDP,Imports of Goods and Services (% GDP),2025-12-31,40.2552113289083,WorldBank,percent_gdp
 ROU,Romania,POLICY_RATE,Policy Rate,2025-10-01,6.5,Manual,percent
 ROU,Romania,POLICY_RATE,Policy Rate,2025-11-01,6.5,Manual,percent
 ROU,Romania,POLICY_RATE,Policy Rate,2025-12-01,6.5,Manual,percent
@@ -1768,11 +1770,11 @@ ROU,Romania,POPULATION,Population,2017-12-31,19588715.0,WorldBank,persons
 ROU,Romania,POPULATION,Population,2018-12-31,19473970.0,WorldBank,persons
 ROU,Romania,POPULATION,Population,2019-12-31,19371648.0,WorldBank,persons
 ROU,Romania,POPULATION,Population,2020-12-31,19265250.0,WorldBank,persons
-ROU,Romania,POPULATION,Population,2021-12-31,19122059.0,WorldBank,persons
-ROU,Romania,POPULATION,Population,2022-12-31,19048502.0,WorldBank,persons
-ROU,Romania,POPULATION,Population,2023-12-31,19061062.0,WorldBank,persons
-ROU,Romania,POPULATION,Population,2024-12-31,19051804.0,WorldBank,persons
-ROU,Romania,POPULATION,Population,2025-12-31,19020271.0,WorldBank,persons
+ROU,Romania,POPULATION,Population,2021-12-31,19122380.0,WorldBank,persons
+ROU,Romania,POPULATION,Population,2022-12-31,19049163.0,WorldBank,persons
+ROU,Romania,POPULATION,Population,2023-12-31,19061402.0,WorldBank,persons
+ROU,Romania,POPULATION,Population,2024-12-31,19055364.0,WorldBank,persons
+ROU,Romania,POPULATION,Population,2025-12-31,19042237.0,WorldBank,persons
 ROU,Romania,UNEMPLOYMENT_RATE,Unemployment Rate,1991-12-31,8.23,WorldBank,percent
 ROU,Romania,UNEMPLOYMENT_RATE,Unemployment Rate,1992-12-31,8.26,WorldBank,percent
 ROU,Romania,UNEMPLOYMENT_RATE,Unemployment Rate,1993-12-31,8.251,WorldBank,percent
